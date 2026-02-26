@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.sqlite
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+dg_env/
+dag_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Data outputs (keep data/sample if needed)
+data/raw/
+data/processed/
+results/
+
+# Temporary working folders
+/tmp*/
+
+# Archives
+*.zip
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
