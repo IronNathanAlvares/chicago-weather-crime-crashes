@@ -956,7 +956,6 @@ All generated interactive HTML files are saved in `results/interactive_figures/`
 ---
 
 **Last Updated**: December 16, 2025  
-**Project**: CA2 - Programming for Artificial Intelligence (Singh)  
 **Architecture**: Modular ETL with Dagster 1.8.8 Orchestration + Streamlit Dashboard  
 **Environment**: Python 3.10 venv with 160+ packages (includes Streamlit, Plotly, statsmodels)  
 **Key Optimizations**: Chunked processing (50k rows), context-managed cursors, BIGINT schema, indexed daily tables  
